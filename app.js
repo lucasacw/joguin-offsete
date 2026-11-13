@@ -23,33 +23,33 @@ const GAME_DATA = {
     tasks: [
       {
         id: 'green_1',
-        title: 'Finalizar prospecção de tomotoy',
-        cheer: '🎯 Prospecção de Tomotoy concluída! Nem o LinkedIn aguentou tanta lábia executiva e foco no resultado!',
-        diceCheer: 'Time Projetos tá voando! O Tomotoy já tá no papo!'
+        title: 'Apresentação fotografia + desdobre com IA',
+        cheer: '📸 Apresentação de fotografia + desdobre com IA concluída! O olhar artístico encontrou o futuro e o resultado ficou de cinema!',
+        diceCheer: 'Fotografia + IA no ponto! O time Projetos tá entregando estética de outro planeta!'
       },
       {
         id: 'green_2',
-        title: 'Finalizar prospecção de ilustrações',
-        cheer: '🎨 Ilustrações prospectadas! O bom gosto desse time deveria pagar imposto de tão fino!',
-        diceCheer: 'Se a arte fizesse barulho, os vizinhos já tinham chamado a polícia de tanto que brilhamos!'
+        title: 'Apresentação prospecção ilustração',
+        cheer: '🎨 Apresentação de prospecção de ilustração finalizada! Traço fino, narrativa forte e cliente pronto pra fechar!',
+        diceCheer: 'Prospecção de ilustração na mesa! Quem segura esse traço do time Projetos?!'
       },
       {
         id: 'green_3',
-        title: 'Finalizar branding megara',
-        cheer: '👑 Branding Megara entregue com padrão de cinema! Pode chamar os investidores que a régua subiu!',
-        diceCheer: 'Megara agora tem alma, identidade e respeito na praça!'
+        title: 'Estruturação prospecção brinquedo',
+        cheer: '🧸 Estruturação da prospecção de brinquedo concluída! Criatividade lúdica com estratégia de gente grande!',
+        diceCheer: 'Brinquedo estruturado e pronto pra encantar! O time Projetos não brinca em serviço!'
       },
       {
         id: 'green_4',
-        title: 'Finalizar ruella',
-        cheer: '✨ Ruella finalizada! A entrega foi tão redonda que merecia virar estudo de caso em Harvard!',
-        diceCheer: 'Ruella tá um espetáculo! Segura essa frente de projetos!'
+        title: 'Pesquisa de referencias e esboços Megara',
+        cheer: '✏️ Pesquisa de referências e esboços da Megara entregues! A base visual ficou tão rica que já dá pra sentir a alma do projeto!',
+        diceCheer: 'Megara ganhando forma nos esboços! Cada referência é um passo rumo ao épico!'
       },
       {
         id: 'green_5',
-        title: 'Finalizar portfolio de fotografia leticia',
-        cheer: '📸 Portfolio da Letícia finalizado! As fotos ficaram tão impecáveis que o feed do Instagram vai até travar!',
-        diceCheer: 'Letícia tem fotos que curam até dor de coluna! Que orgulho!'
+        title: 'Template padrão de apresentações básicas para uso interno',
+        cheer: '📐 Template padrão de apresentações internas pronto! Agora todo deck da casa vai sair alinhado na régua!',
+        diceCheer: 'Template interno nos trinques! Produtividade e beleza andando de mãos dadas!'
       }
     ]
   },
@@ -62,33 +62,33 @@ const GAME_DATA = {
     tasks: [
       {
         id: 'red_1',
-        title: 'Alcançar 500 seguidores',
-        cheer: '🚀 500 seguidores conquistados! O algoritmo do Instagram tentou sabotar, mas nós somos mais teimosos que ele!',
-        diceCheer: '500 almas no nosso culto de engajamento! Quem segura?!'
+        title: 'Páginas Home, Sobre, Contato',
+        cheer: '🌐 Páginas Home, Sobre e Contato no ar! A vitrine da Offsete agora acolhe cada visitante com estilo!',
+        diceCheer: 'Home, Sobre e Contato prontas! A casa digital tá impecável!'
       },
       {
         id: 'red_2',
-        title: 'Alcançar 33 posts',
-        cheer: '📰 33 posts na timeline! Mark Zuckerberg acabou de ligar querendo saber qual é o segredo do nosso ritmo!',
-        diceCheer: '33 posts de puro suco de criatividade e design sem dó!'
+        title: 'Páginas Portfólio: total 11',
+        cheer: '🖼️ Todas as 11 páginas de Portfólio entregues! Um desfile de projetos que faz qualquer cliente suspirar!',
+        diceCheer: '11 páginas de Portfólio no bolso! É vitrine de respeito que chama!'
       },
       {
         id: 'red_3',
-        title: 'Finalizar 198 stories',
-        cheer: '📱 198 stories entregues! O botão de volume dos celulares dos seguidores nunca trabalhou tanto!',
-        diceCheer: '198 stories é maratona olímpica! Os polegares do time merecem medalha de honra!'
+        title: 'Páginas Projetos: 9',
+        cheer: '🚀 Bloco de 9 páginas de Projetos finalizado! Ritmo alucinante e qualidade lá no teto!',
+        diceCheer: '9 páginas de Projetos entregues! O time Mídias tá voando baixo!'
       },
       {
         id: 'red_4',
-        title: 'Aumentar engajamento para 30%',
-        cheer: '📈 30% de engajamento atingido! Comentários, curtidas e reações caindo como chuva de verão!',
-        diceCheer: 'A taxa de 30% tá maior que a taxa Selic! Que pancada de alcance!'
+        title: 'Páginas Projetos: 8',
+        cheer: '⚡ Mais 8 páginas de Projetos concluídas! A esteira criativa não para um segundo!',
+        diceCheer: 'Mais 8 páginas na conta! A consistência do time Mídias é surreal!'
       },
       {
         id: 'red_5',
-        title: 'Estimular equipe a engajar',
-        cheer: '🙌 Todo mundo engajado e comentando! Se tiver sorteio de comentário, a gente ganha de nós mesmos!',
-        diceCheer: 'Equipe reunida engajando em peso! A firma nunca foi tão unida!'
+        title: 'Páginas Projetos: 8',
+        cheer: '🏆 Últimas 8 páginas de Projetos finalizadas! O site inteiro ganhou vida e potência máxima!',
+        diceCheer: 'Fechando as 8 páginas finais de Projetos com chave de ouro!'
       }
     ]
   },
@@ -101,33 +101,33 @@ const GAME_DATA = {
     tasks: [
       {
         id: 'blue_1',
-        title: 'Arrecadar pagamentos',
-        cheer: '💸 O PIX cantou e a paz reinou! O time Zelo cobra com a elegância de um lorde e a eficiência da Receita!',
-        diceCheer: 'Boleto pago é serotonina pura correndo nas veias da equipe!'
+        title: 'Workspace 2026',
+        cheer: '🗂️ Workspace 2026 estruturado! Casa arrumada, fluxos claros e paz operacional garantida!',
+        diceCheer: 'Workspace 2026 rodando liso! Organização que dá gosto de ver!'
       },
       {
         id: 'blue_2',
-        title: 'Finalizar apresentação padrão',
-        cheer: '📊 Apresentação padrão nos trinques! Os slides ficaram tão alinhados que até o Steve Jobs aplaudiria em pé!',
-        diceCheer: 'Se o design desse slide fosse comida, era banquete Michelin com estrela!'
+        title: 'Fluxograma funcional para as frentes 2027',
+        cheer: '🗺️ Fluxograma funcional das frentes 2027 concluído! O futuro já tem mapa, rota e clareza!',
+        diceCheer: '2027 já tá desenhado no fluxograma! Visão de longo prazo é outro nível!'
       },
       {
         id: 'blue_3',
-        title: 'Enviar alertas das próximas reuniões',
-        cheer: '⏰ Alertas enviados! Ninguém tem desculpa de falar que esqueceu o link do Google Meet!',
-        diceCheer: 'Pontualidade britânica no coração do projeto! Ninguém fica pra trás!'
+        title: 'Aprovar e aplicar nova organização drive',
+        cheer: '📁 Nova organização do Drive aprovada e aplicada! Nunca mais ninguém vai perguntar "onde tá aquele arquivo?"!',
+        diceCheer: 'Drive organizado é sinônimo de paz de espírito e zero retrabalho!'
       },
       {
         id: 'blue_4',
-        title: 'Fazer ata das reuniões',
-        cheer: '📝 Ata documentada! O que foi dito na reunião agora é sagrado e tem respaldo legal cósmico!',
-        diceCheer: 'Quem tem ata documentada tem paz de espírito no final do trimestre!'
+        title: 'Segurança e logins',
+        cheer: '🔐 Segurança e logins blindados! Cofre trancado, acessos em dia e tranquilidade total pra equipe!',
+        diceCheer: 'Segurança e logins em ordem! Ninguém passa pela defesa do time Zelo!'
       },
       {
         id: 'blue_5',
-        title: 'Agendar reunião de encerramento apresentando um report geral',
-        cheer: '🏆 Reunião de encerramento agendada e report preparado! A organização desse time dá até arrepio!',
-        diceCheer: 'O grande encerramento vem aí com gráficos subindo e champagne na mesa!'
+        title: 'Propor Encontro Offsete',
+        cheer: '🥂 Proposta do Encontro Offsete lançada! Hora de celebrar, alinhar e fortalecer os laços da equipe!',
+        diceCheer: 'Encontro Offsete proposto! União e celebração pra fechar o ciclo com alma!'
       }
     ]
   },
@@ -140,33 +140,27 @@ const GAME_DATA = {
     tasks: [
       {
         id: 'yellow_1',
-        title: 'Apresentar plano de produtos',
-        cheer: '📦 Plano de produtos na mesa! A concorrência tá ligando pra mãe pedindo consolo depois dessa!',
-        diceCheer: 'Vitrine de produtos pronta! A loja vai ser o ponto mais badalado do pedaço!'
+        title: 'Em análise',
+        cheer: '🔍 Primeira frente da Loja analisada e destravada! Clareza na estratégia pra avançar com segurança!',
+        diceCheer: 'Loja em movimento! Cada análise bem feita é um passo firme no tabuleiro!'
       },
       {
         id: 'yellow_2',
-        title: 'Agendar data para iniciar planejamento de campanha',
-        cheer: '📅 Data do planejamento travada na agenda! O cronograma tá mais afiado que faca de chef!',
-        diceCheer: 'Campanha desenhada com antecedência evita noites em claro tomando energético!'
+        title: 'Em análise',
+        cheer: '🧭 Segunda etapa da Loja definida! O plano tá ganhando corpo e consistência!',
+        diceCheer: 'Segunda casa da Loja conquistada! Vamos com calma e precisão!'
       },
       {
         id: 'yellow_3',
-        title: 'Agendar data para iniciar campanha de venda',
-        cheer: '🛒 Data de vendas oficializada! Pode preparar o estoque que o carrinho dos clientes vai cantar!',
-        diceCheer: 'Prepara a máquina de cartão que a previsão do tempo é chuva de pedidos!'
+        title: 'Em análise',
+        cheer: '💡 Terceira análise da Loja concluída! As peças do quebra-cabeça estão se encaixando!',
+        diceCheer: 'Mais um avanço na Loja! A vitrine do futuro tá sendo lapidada!'
       },
       {
         id: 'yellow_4',
-        title: 'Passos do fluxo logístico de venda',
-        cheer: '🚚 Fluxo logístico impecável! Nem os Correios entregam com tanta certeza e serenidade!',
-        diceCheer: 'Logística afinada: o pacote sai da esteira e cai com carinho na mão do cliente!'
-      },
-      {
-        id: 'yellow_5',
-        title: 'Passos do fluxo de atendimento',
-        cheer: '💬 Atendimento desenhado no mais alto padrão! Cliente vai ser tratado com carinho e agilidade de ouro!',
-        diceCheer: 'Pós-venda com amor e resposta rápida: segredo supremo dos gigantes do mercado!'
+        title: 'Em análise',
+        cheer: '🌟 Quarta e última análise da Loja finalizada! Tudo pronto para os próximos grandes passos!',
+        diceCheer: 'Loja completando a trilha com inteligência e cuidado!'
       }
     ]
   }
@@ -708,15 +702,20 @@ class JoguinApp {
       this.sound.playTaskComplete();
       this.triggerConfetti();
 
-      // Checa se a 20ª meta geral foi batida (Vitória Coletiva) ou se a frente chegou ao pódio (5/5)
-      const allTasksDone = Object.values(this.state.completedTasks).filter(Boolean).length === 20;
+      // Checa se todas as metas gerais foram batidas (Vitória Coletiva) ou se a frente chegou ao pódio
+      const totalMetas = Object.values(GAME_DATA).reduce((sum, t) => sum + t.tasks.length, 0);
+      const totalDoneCount = Object.values(GAME_DATA).reduce(
+        (sum, t) => sum + t.tasks.filter(tk => !!this.state.completedTasks[tk.id]).length,
+        0
+      );
+      const allTasksDone = totalDoneCount === totalMetas;
       const currentTeamDoneCount = team.tasks.filter(t => !!this.state.completedTasks[t.id]).length;
 
       if (allTasksDone) {
-        // Se todas as 20 foram concluídas, a Grande Vitória Coletiva já será acionada no updateUI()
+        // Se todas as metas foram concluídas, a Grande Vitória Coletiva já será acionada no updateUI()
         this.closeCelebrationModal();
         this.closeTeamGoalModal();
-      } else if (currentTeamDoneCount === 5) {
+      } else if (currentTeamDoneCount === team.tasks.length) {
         this.triggerTeamGoal(team);
       } else {
         this.showCelebrationModal(team, task);
@@ -786,7 +785,7 @@ class JoguinApp {
     this.ensureStateHealth();
 
     let totalDone = 0;
-    const totalMetas = 20;
+    const totalMetas = Object.values(GAME_DATA).reduce((sum, team) => sum + team.tasks.length, 0);
 
     // Atualiza cada time
     Object.values(GAME_DATA).forEach((team) => {
@@ -865,10 +864,10 @@ class JoguinApp {
         }
       }
 
-      // 5. Atualiza texto do time "X/5 concluídas"
+      // 5. Atualiza texto do time "X/N concluídas"
       const countEl = document.getElementById(`count-${team.id}`);
       if (countEl) {
-        countEl.textContent = `${teamDoneCount}/5 concluídas`;
+        countEl.textContent = `${teamDoneCount}/${team.tasks.length} concluídas`;
       }
 
       // 6. Move o pino correspondente no tabuleiro
@@ -904,17 +903,18 @@ class JoguinApp {
     const pawn = document.getElementById(`pawn-${teamId}`);
     if (!pawn) return;
 
+    const totalForTeam = GAME_DATA[teamId]?.tasks?.length || 5;
     let targetSlot = null;
 
     if (count === 0) {
       targetSlot = document.getElementById(`base-slot-${teamId}`);
-    } else if (count >= 1 && count <= 4) {
+    } else if (count >= totalForTeam) {
+      targetSlot = document.getElementById(`podium-${teamId}`);
+    } else {
       const tile = document.getElementById(`tile-${teamId}-${count}`);
       if (tile) {
         targetSlot = tile.querySelector('.tile-pawn-slot');
       }
-    } else if (count >= 5) {
-      targetSlot = document.getElementById(`podium-${teamId}`);
     }
 
     if (targetSlot && pawn.parentElement !== targetSlot) {
@@ -1014,7 +1014,7 @@ class JoguinApp {
       const emptyNotice = document.createElement('div');
       emptyNotice.className = 'select-tasks-empty';
       emptyNotice.innerHTML = `
-        🎉 <strong>Todas as 5 metas da frente ${team.name} já foram concluídas!</strong><br>
+        🎉 <strong>Todas as ${team.tasks.length} metas da frente ${team.name} já foram concluídas!</strong><br>
         O pino deste time já está brilhando no centro da Missão Offsete 2026!
       `;
       this.taskSelectList.appendChild(emptyNotice);
