@@ -140,27 +140,33 @@ const GAME_DATA = {
     tasks: [
       {
         id: 'yellow_1',
-        title: 'Em análise',
-        cheer: '🔍 Primeira frente da Loja analisada e destravada! Clareza na estratégia pra avançar com segurança!',
-        diceCheer: 'Loja em movimento! Cada análise bem feita é um passo firme no tabuleiro!'
+        title: 'Criação de planilha de Pedidos (pedidos, cliente, valor)',
+        cheer: '📊 Planilha de pedidos no ar! Agora cada venda tem nome, sobrenome e valor na ponta do lápis!',
+        diceCheer: 'Planilha de pedidos organizada! Controle financeiro da Loja tá brilhando!'
       },
       {
         id: 'yellow_2',
-        title: 'Em análise',
-        cheer: '🧭 Segunda etapa da Loja definida! O plano tá ganhando corpo e consistência!',
-        diceCheer: 'Segunda casa da Loja conquistada! Vamos com calma e precisão!'
+        title: 'Criação de Notion de acompanhamento de Status dos Pedidos',
+        cheer: '📋 Notion de status dos pedidos criado! Da produção à entrega, nada escapa do radar da Loja!',
+        diceCheer: 'Notion rodando liso! Cada pedido acompanhado com carinho do início ao fim!'
       },
       {
         id: 'yellow_3',
-        title: 'Em análise',
-        cheer: '💡 Terceira análise da Loja concluída! As peças do quebra-cabeça estão se encaixando!',
-        diceCheer: 'Mais um avanço na Loja! A vitrine do futuro tá sendo lapidada!'
+        title: 'Criação de Planilha de precificação de Produtos',
+        cheer: '💰 Planilha de precificação pronta! Margem saudável, preço justo e zero chute na hora de vender!',
+        diceCheer: 'Precificação na régua! A matemática da Loja agora trabalha a nosso favor!'
       },
       {
         id: 'yellow_4',
-        title: 'Em análise',
-        cheer: '🌟 Quarta e última análise da Loja finalizada! Tudo pronto para os próximos grandes passos!',
-        diceCheer: 'Loja completando a trilha com inteligência e cuidado!'
+        title: 'Pesquisa de Plataformas de e-commerce',
+        cheer: '🛒 Pesquisa de plataformas de e-commerce concluída! A vitrine digital perfeita já tá no horizonte!',
+        diceCheer: 'Plataformas mapeadas! A Loja vai entrar no ar com a melhor estrutura possível!'
+      },
+      {
+        id: 'yellow_5',
+        title: 'Pesquisa de nichos, produtos e modelos de negócios de produção artística ("starterpacks" ou "lootbox" "mailclub" de fandoms, influencers, e estúdios de Design)',
+        cheer: '🎁 Pesquisa de nichos e modelos artísticos finalizada! Starterpacks, lootboxes e mailclubs prontos pra virar desejo puro!',
+        diceCheer: 'Modelos de produção artística mapeados! A Loja tá nascendo com alma de colecionador!'
       }
     ]
   }
