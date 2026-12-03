@@ -165,21 +165,47 @@ class GameSyncManager {
       }
 
       this.firebaseDb = firebase.database();
-      this.dbRef = this.firebaseDb.ref('missao_dezembro_2026');
 
-      // Escuta mudanças em tempo real na nuvem
-      this.dbRef.on('value', (snapshot) => {
-        const cloudState = snapshot.val();
-        // Sanitiza para garantir que se for null ou faltar campos, retorne objeto seguro
-        const cleanState = this._sanitizeState(cloudState);
-        this._notifyListeners(cleanState, 'firebase');
-      }, (error) => {
-        console.error('Erro de permissão ou conexão no Firebase:', error);
-      });
+      const attachDatabaseListener = () => {
+        if (this.dbRef) {
+          this.dbRef.off();
+        }
+        this.dbRef = this.firebaseDb.ref('missao_dezembro_2026');
 
-      this.isFirebaseActive = true;
-      localStorage.setItem(FIREBASE_CONFIG_KEY, JSON.stringify(config));
-      this._notifyStatusChange();
+        // Escuta mudanças em tempo real na nuvem
+        this.dbRef.on('value', (snapshot) => {
+          const cloudState = snapshot.val();
+          // Sanitiza para garantir que se for null ou faltar campos, retorne objeto seguro
+          const cleanState = this._sanitizeState(cloudState);
+          this._notifyListeners(cleanState, 'firebase');
+        }, (error) => {
+          console.error('Erro de permissão ou conexão no Firebase:', error);
+        });
+
+        this.isFirebaseActive = true;
+        localStorage.setItem(FIREBASE_CONFIG_KEY, JSON.stringify(config));
+        this._notifyStatusChange();
+      };
+
+      if (typeof firebase.auth === 'function') {
+        const auth = firebase.auth();
+        if (auth.currentUser) {
+          attachDatabaseListener();
+        } else {
+          auth.signInAnonymously()
+            .then(() => {
+              attachDatabaseListener();
+            })
+            .catch((err) => {
+              console.error('Falha na autenticação anônima do Firebase:', err);
+              this.isFirebaseActive = false;
+              this._notifyStatusChange();
+            });
+        }
+      } else {
+        attachDatabaseListener();
+      }
+
       return true;
     } catch (err) {
       console.error('Falha ao conectar ao Firebase:', err);
