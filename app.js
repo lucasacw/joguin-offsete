@@ -624,6 +624,11 @@ class JoguinApp {
       this.updateSyncBadge();
     });
 
+    // Exibe alerta amigável se houver falha de rede, auth ou permissão no Firebase
+    window.GameSync.onSyncError(({ title, message }) => {
+      this.showSyncErrorToast(title, message);
+    });
+
     // 2. Registra escutador de atualizações remotas / de outras abas
     window.GameSync.onStateChange((newState, source) => {
       const prevCompleted = { ...(this.state.completedTasks || {}) };
@@ -677,6 +682,8 @@ class JoguinApp {
     const team = GAME_DATA[teamId];
     const task = team.tasks.find(t => t.id === taskId);
 
+    let historyItem = null;
+
     if (isNowDone) {
       const timeStr = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
       
@@ -691,14 +698,16 @@ class JoguinApp {
         return !(item.teamId === teamId && item.taskTitle === task.title);
       });
 
-      this.state.history.unshift({
+      historyItem = {
         taskId: taskId,
         teamId: team.id,
         teamName: team.name,
         taskTitle: task.title,
         cheer: task.cheer,
         time: timeStr
-      });
+      };
+
+      this.state.history.unshift(historyItem);
 
       if (this.state.history.length > 20) {
         this.state.history.pop();
@@ -750,8 +759,8 @@ class JoguinApp {
       this.sound.playPawnStep();
     }
 
-    // Publica o novo estado para a rede / abas
-    window.GameSync.publishState(this.state);
+    // Publica alteração granular desta tarefa para a rede / abas
+    window.GameSync.publishTaskToggle(taskId, isNowDone, historyItem, this.state);
     this.updateUI();
   }
 
@@ -780,8 +789,8 @@ class JoguinApp {
       this.btnRollDice.style.transform = '';
     }, 250);
 
-    // Propaga a rolagem de dados em tempo real para a tela dos colegas
-    window.GameSync.publishState(this.state);
+    // Propaga apenas a rolagem de dados em tempo real para a tela dos colegas
+    window.GameSync.publishCheer(this.state.lastCheer, this.state);
   }
 
   /**
@@ -1054,6 +1063,22 @@ class JoguinApp {
     }, 6000);
   }
 
+  showSyncErrorToast(title, message) {
+    if (!this.liveToast) return;
+    this.toastIcon.textContent = '⚠️';
+    this.toastTeam.textContent = title || 'Erro de Sincronização';
+    this.toastTeam.style.color = '#dc2626';
+    this.toastTask.textContent = 'Falha ao sincronizar com a equipe';
+    this.toastCheer.textContent = message;
+    this.liveToast.style.borderColor = '#ef4444';
+    this.liveToast.removeAttribute('aria-hidden');
+
+    if (this.toastTimer) clearTimeout(this.toastTimer);
+    this.toastTimer = setTimeout(() => {
+      this.closeLiveToast();
+    }, 8000);
+  }
+
   closeLiveToast() {
     if (this.liveToast) {
       this.liveToast.setAttribute('aria-hidden', 'true');
@@ -1176,7 +1201,7 @@ class JoguinApp {
         author: "O Juiz do Jogo 🎲"
       }
     };
-    window.GameSync.publishState(this.state);
+    window.GameSync.resetAll(this.state);
     this.updateUI();
   }
 
@@ -1228,6 +1253,9 @@ class JoguinApp {
     const status = window.GameSync.getStatus();
     this.syncDot.className = `sync-dot ${status.dotClass}`;
     this.syncLabel.textContent = status.label;
+    if (this.btnSyncStatus && status.title) {
+      this.btnSyncStatus.title = status.title;
+    }
   }
 }
 
